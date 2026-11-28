@@ -50,31 +50,28 @@ Outside of programming, you'll probably find me listening to music, exploring in
 ## 📌 Current projects
 
 <div align="center">
-
-<a href="https://github.com/zimavi/Shirabe.Client">
-  <img 
-    width="32%"
-    src="./profile/pin-stats-zimavi-shirabe-client.svg"
-    alt="Music deserves more than just a play button"
-  />
-</a>
-
-<a href="https://github.com/zimavi/oxygen">
-  <img 
-    width="32%"
-    src="./profile/pin-stats-zimavi-oxygen.svg"
-    alt="Custom compiler"
-  />
-</a>
-
-<a href="https://github.com/yukihana-project/YukihanaOS">
-  <img 
-    width="32%"
-    src="./profile/pin-stats-yukihana-project-yukihanaos.svg"
-    alt="CosmosOS based operating system"
-  />
-</a>
-
+  <a href="https://github.com/yukihana-project/YukihanaOS">
+    <img
+      width="48%"
+      src="./profile/pin-stats-yukihana-project-yukihanaos.svg"
+      alt="YukihanaOS"
+    />
+  </a>
+  <a href="https://github.com/zimavi/Shirabe.Client">
+    <img
+      width="48%"
+      src="./profile/pin-stats-zimavi-shirabe-client.svg"
+      alt="Shirabe.Client"
+    />
+  </a>
+  <br/>
+  <a href="https://github.com/zimavi/oxygen">
+    <img
+      width="48%"
+      src="./profile/pin-stats-zimavi-oxygen.svg"
+      alt="Oxygen compiler, runtime, and standard library"
+    />
+  </a>
 </div>
 
 ## 🚀 Featured Projects
