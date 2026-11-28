@@ -8,9 +8,13 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
 
     permissions:
       contents: write
+      
+    env:
+      CARD_THEME: "bg_color=0D1117&title_color=EF8FBE&text_color=C9D1D9&icon_color=BCA0D7&border_color=30363D"
 
     steps:
       - uses: actions/checkout@v6
@@ -19,44 +23,58 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&hide_rank=true&bg_color=0D1117
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_rank=true&${{ env.CARD_THEME }}
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
 
       - name: Generate top languages card
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&bg_color=0D1117
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&${{ env.CARD_THEME }}
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
 
       - name: Generate pin card (yukihana-project/YukihanaOS)
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: pin
-          options: username=yukihana-project&repo=YukihanaOS&bg_color=0D1117
+          options: username=yukihana-project&repo=YukihanaOS&${{ env.CARD_THEME }}
           path: profile/pin-stats-yukihana-project-yukihanaos.svg
           token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
       - name: Generate pin card (zimavi/Shirabe.Client)
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: pin
-          options: username=zimavi&repo=Shirabe.Client&bg_color=0D1117
+          options: username=zimavi&repo=Shirabe.Client&${{ env.CARD_THEME }}
           path: profile/pin-stats-zimavi-shirabe-client.svg
           token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
       - name: Generate pin card (zimavi/oxygen)
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: pin
-          options: username=zimavi&repo=oxygen&bg_color=0D1117
+          options: username=zimavi&repo=oxygen&${{ env.CARD_THEME }}
           path: profile/pin-stats-zimavi-oxygen.svg
           token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
 
       - name: Commit cards
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
           git add profile/*.svg
-          git commit -m "Update README cards" || exit 0
+          
+          if git diff --cached --quiet; then
+            echo "README cards are already up to date."
+            exit 0
+          fi
+
+          git commit -m "chore(profile): update README cards"
           git push
