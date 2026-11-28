@@ -72,6 +72,12 @@ Outside of programming, you'll probably find me listening to music, exploring in
 
 [Repository](https://github.com/yukihana-project/YukihanaOS)
 
+## 🎵 Shirabe（シラベ）
+
+> Open-source music streaming platform in development, beginning with a standalone local music player and gradually expanding into a multi-component ecosystem with dedicated backend nodes, network authority infrastructure and creator tools.
+
+**Current milestone:** Local music player (`Shirabe.Client`)
+
 # 🛠 Tech Stack
 
 <p>
