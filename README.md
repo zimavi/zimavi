@@ -122,14 +122,14 @@ Outside of programming, you'll probably find me listening to music, exploring in
 <div align="center">
   <img 
     src="./profile/stats.svg"
-    height="165"
+    width="46%"
     alt="GitHub statistics"
   />
 </div>
 <div align="center">
   <img
     src="./profile/top-langs.svg"
-    height="165"
+    width="46%"
     alt="Most used programming languages"
   />
 </div>
