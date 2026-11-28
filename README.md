@@ -125,8 +125,6 @@ Outside of programming, you'll probably find me listening to music, exploring in
     width="46%"
     alt="GitHub statistics"
   />
-</div>
-<div align="center">
   <img
     src="./profile/top-langs.svg"
     width="46%"
